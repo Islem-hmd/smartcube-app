@@ -1,0 +1,1 @@
+participant_id,visit_id,session_start_utc,plan_seed,trial_id,target_sequence,observed_sequence,finished_status,sequence_result,missing_action,pause_noted,finished_device_ms,finished_host_utc,n_events,n_voided,any_uncertain,technical_issue,exclusion_reason,excluded,notes

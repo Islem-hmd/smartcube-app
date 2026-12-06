@@ -1,0 +1,5 @@
+participant_id,visit_id,session_start_utc,plan_seed,trial_id,trial_type,event_index,cue,observed_action,cue_result,onset_device_ms,onset_sample_index,onset_epoch,onset_host_utc,completion_device_ms,completion_sample_index,completion_epoch,completion_host_utc,sync_ok,uncertain_review,voided,technical_issue,exclusion_reason,excluded,event_note,trial_note
+P001,V03,2026-12-05T17:22:10+00:00,242099,PR01,PRACTICE,1,SHAKE,LEFT,MISMATCH,82754,4113,1,2026-12-05T17:23:41.287821+00:00,84028,4177,1,2026-12-05T17:23:42.562081+00:00,1,0,0,,,0,,
+P001,V03,2026-12-05T17:27:40+00:00,296671,PR01,PRACTICE,1,SHAKE,LEFT,MISMATCH,109599,3832,1,2026-12-05T17:29:19.106725+00:00,112924,3999,1,2026-12-05T17:29:22.431617+00:00,1,0,0,,,0,,
+P001,V03,2026-12-05T17:27:40+00:00,296671,I01,ISOLATED,1,LEFT,LEFT,MATCH,220274,9366,1,2026-12-05T17:31:09.781117+00:00,222819,9493,1,2026-12-05T17:31:12.325596+00:00,1,0,0,,,0,,
+P001,V03,2026-12-05T17:27:40+00:00,296671,I02,ISOLATED,1,SHAKE,SHAKE,MATCH,235004,10103,1,2026-12-05T17:31:24.510584+00:00,237919,10249,1,2026-12-05T17:31:27.425910+00:00,1,0,0,,,0,,
